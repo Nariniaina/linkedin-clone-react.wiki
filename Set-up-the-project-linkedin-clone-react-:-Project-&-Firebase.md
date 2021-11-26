@@ -1,5 +1,3 @@
-#  Welcome to the linkedin-clone-react wiki!
-
 This is a Roadmap if you want to create project like this Linkedin-clone.
 
 ##   First : Create and Setup the project
